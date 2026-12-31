@@ -1,6 +1,6 @@
-/* AniketosHEN distribution identity.
+/* OceanBoxHEN distribution identity.
  *
- * AniketosHEN is a derivative distribution of OnionHEN
+ * OceanBoxHEN is a derivative distribution of OnionHEN
  * (https://github.com/aydencharles/onionHEN, Copyright (C) OnionHEN /
  * LightningMods, GPL-3.0-or-later). This header is the single place that
  * names the distribution and the persistent locations it owns.
@@ -15,12 +15,12 @@
 #pragma once
 
 /* Name shown to users, in logs, notifications and artifact names. */
-#define ONION_DIST_NAME "AniketosHEN"
+#define ONION_DIST_NAME "OceanBoxHEN"
 /* Directory component under /data, /user/data and on USB drives. */
-#define ONION_DIST_DIR_NAME "AniketosHEN"
+#define ONION_DIST_DIR_NAME "OceanBoxHEN"
 
 /* The upstream distribution this tree derives from and migrates from. */
-#define ONION_DIST_LEGACY_NAME "OnionHEN"
+#define ONION_DIST_LEGACY_NAME "OceanBoxHEN"
 #define ONION_DIST_LEGACY_DIR_NAME "OnionHEN"
 #define ONION_DIST_UPSTREAM_URL "https://github.com/aydencharles/onionHEN"
 
